@@ -2,9 +2,15 @@
 __pycache__/
 *.py[cod]
 
+# Virtual environment
+.venv/
+
 # macOS
 .DS_Store
 
 # Generated output folders
 build/
 chk/
+my_results/
+my_figs/
+my_tables/
