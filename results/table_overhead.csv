@@ -1,0 +1,4 @@
+tech,pkts,bytes,checks,pkts_per_check_ok,bytes_per_check_ok,pkts_per_check_fail_host,bytes_per_check_fail_host,pkts_per_check_fail_service,bytes_per_hour_T10,bytes_per_hour_T30
+ICMP,3520,344960,1760,2.0,196.0,1.0,98.0,,70560.0,23520.0
+SNMP,3520,374880,1760,2.0,213.0,1.0,103.0,2.0,76680.0,25560.0
+TCP,12320,841280,1760,7.0,478.0,1.0,74.0,2.0,172080.0,57360.0

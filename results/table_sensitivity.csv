@@ -1,0 +1,49 @@
+factor,value,block,tech,mean_delay,fa_per1000
+Timeout,0.5,B4,ICMP,5.339017272559421,
+Timeout,0.5,B4,SNMP,5.369708303192894,
+Timeout,0.5,B4,TCP,5.7667323705068005,
+Timeout,0.5,B5,SNMP,7.903417325708433,
+Timeout,0.5,B5,TCP,4.921807391671852,
+Timeout,0.5,B2 (5% loss),ICMP,,85.83333333333333
+Timeout,0.5,B2 (5% loss),SNMP,,85.55555555555556
+Timeout,0.5,B2 (5% loss),TCP,,83.05555555555554
+Timeout,1.0,B4,ICMP,5.839017272559421,
+Timeout,1.0,B4,SNMP,5.869708303192894,
+Timeout,1.0,B4,TCP,6.2667323705068005,
+Timeout,1.0,B5,SNMP,7.903417325708433,
+Timeout,1.0,B5,TCP,4.921807391671852,
+Timeout,1.0,B2 (5% loss),ICMP,,85.83333333333333
+Timeout,1.0,B2 (5% loss),SNMP,,85.55555555555556
+Timeout,1.0,B2 (5% loss),TCP,,83.05555555555554
+Timeout,2.0,B4,ICMP,6.839017272559421,
+Timeout,2.0,B4,SNMP,6.869708303192894,
+Timeout,2.0,B4,TCP,7.2667323705068005,
+Timeout,2.0,B5,SNMP,7.903417325708433,
+Timeout,2.0,B5,TCP,4.921807391671852,
+Timeout,2.0,B2 (5% loss),ICMP,,85.83333333333333
+Timeout,2.0,B2 (5% loss),SNMP,,85.55555555555556
+Timeout,2.0,B2 (5% loss),TCP,,83.05555555555554
+SNMP agent update delay (max),0.0,B4,ICMP,5.839017272559421,
+SNMP agent update delay (max),0.0,B4,SNMP,5.869708303192894,
+SNMP agent update delay (max),0.0,B4,TCP,6.2667323705068005,
+SNMP agent update delay (max),0.0,B5,SNMP,4.903434634351713,
+SNMP agent update delay (max),0.0,B5,TCP,4.921807391671852,
+SNMP agent update delay (max),0.0,B2 (5% loss),ICMP,,85.83333333333333
+SNMP agent update delay (max),0.0,B2 (5% loss),SNMP,,85.55555555555556
+SNMP agent update delay (max),0.0,B2 (5% loss),TCP,,83.05555555555554
+SNMP agent update delay (max),5.0,B4,ICMP,5.839017272559421,
+SNMP agent update delay (max),5.0,B4,SNMP,5.869708303192894,
+SNMP agent update delay (max),5.0,B4,TCP,6.2667323705068005,
+SNMP agent update delay (max),5.0,B5,SNMP,7.903417325708433,
+SNMP agent update delay (max),5.0,B5,TCP,4.921807391671852,
+SNMP agent update delay (max),5.0,B2 (5% loss),ICMP,,85.83333333333333
+SNMP agent update delay (max),5.0,B2 (5% loss),SNMP,,85.55555555555556
+SNMP agent update delay (max),5.0,B2 (5% loss),TCP,,83.05555555555554
+SNMP agent update delay (max),15.0,B4,ICMP,5.839017272559421,
+SNMP agent update delay (max),15.0,B4,SNMP,5.869708303192894,
+SNMP agent update delay (max),15.0,B4,TCP,6.2667323705068005,
+SNMP agent update delay (max),15.0,B5,SNMP,14.570362912508761,
+SNMP agent update delay (max),15.0,B5,TCP,4.921807391671852,
+SNMP agent update delay (max),15.0,B2 (5% loss),ICMP,,85.83333333333333
+SNMP agent update delay (max),15.0,B2 (5% loss),SNMP,,85.55555555555556
+SNMP agent update delay (max),15.0,B2 (5% loss),TCP,,83.05555555555554

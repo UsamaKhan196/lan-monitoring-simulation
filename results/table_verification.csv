@@ -1,0 +1,12 @@
+check,result,detail
+V1 No failed checks under baseline,Pass,0 of 60 baseline trial-technique pairs had any failed check
+V2 No false alarms under baseline,Pass,0 false alarms in 4800 baseline checks (both thresholds)
+V3 ICMP never alarms on a service failure,Pass,0 of 40 ICMP service-failure cases alarmed
+V4 Every host failure is detected by every technique (no loss),Pass,120 of 120 detected
+"V5 Host-failure delay with k=3 lies within [2T, 3T + timeout]",Pass,"min 21.64 s, max 87.73 s"
+V6 Per-check failure probability matches model (Loss 1%),Pass,"model 1.99%, simulated 2.37%"
+V6 Per-check failure probability matches model (Loss 5%),Pass,"model 9.75%, simulated 9.85%"
+V6 Per-check failure probability matches model (Loss 10%),Pass,"model 19.00%, simulated 18.46%"
+V6 Per-check failure probability matches model (Congestion),Pass,"model 9.09%, simulated 9.90%"
+"V7 Packets per successful check = 2 (ICMP), 2 (SNMP), 7 (TCP)",Pass,"ICMP 2, SNMP 2, TCP 7"
+V8 Same seed reproduces identical results,Pass,two runs with seed 99 compared row by row

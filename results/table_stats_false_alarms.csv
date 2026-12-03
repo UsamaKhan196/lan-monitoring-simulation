@@ -1,0 +1,13 @@
+family,group,n,stat,p,mean_k1,mean_k3,p_holm
+H3 k=1 vs k=3 false alarms (Wilcoxon),ICMP,80,0.0,2.3472556581571563e-14,7.05,0.1,7.041766974471469e-14
+H3 k=1 vs k=3 false alarms (Wilcoxon),SNMP,80,0.0,5.0240200923127314e-14,7.1625,0.1,7.041766974471469e-14
+H3 k=1 vs k=3 false alarms (Wilcoxon),TCP,80,0.0,3.366390183256302e-14,6.5625,0.1625,7.041766974471469e-14
+"False alarms across techniques, k=1 (Friedman)","Congestion, T=10 s",10,0.3684210526315879,0.8317606778818718,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Congestion, T=30 s",10,1.1666666666666792,0.5580351457700437,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Loss 1%, T=10 s",10,2.0000000000000093,0.3678794411714408,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Loss 1%, T=30 s",10,1.5625,0.45783336177161427,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Loss 10%, T=10 s",10,0.05263157894738039,0.9740274534202954,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Loss 10%, T=30 s",10,3.7222222222222316,0.15549975683733455,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Loss 5%, T=10 s",10,1.3888888888888888,0.4993517885992761,,,1.0
+"False alarms across techniques, k=1 (Friedman)","Loss 5%, T=30 s",10,3.5882352941176605,0.16627410008103577,,,1.0
+"H3 effect of loss level, k=1 (Kruskal-Wallis)",all techniques,240,212.39991854658683,8.820463308669247e-46,,,8.820463308669247e-46
